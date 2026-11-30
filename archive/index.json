@@ -1052,6 +1052,19 @@
       }
     ]
   },
+  "NP4_2ND_BVHB_V4.0.1.261112_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:11:38Z",
+        "asset": "NP4_2ND_BVHB_V4.0.1.261112_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/NP4_2ND_BVHB_V4.0.1.261112_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:31 GMT",
+        "sha256": "e883357bc087f35265a211671863047f2d318ad1d20d8de4c2f7b20545b76f1e",
+        "size": 50502428,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP4_2ND_BVHB_V4.0.1.261112_R1.zip"
+      }
+    ]
+  },
   "NP8_2ND_BVHB_V2.0.0.260516_R8": {
     "revisions": [
       {
@@ -1078,6 +1091,19 @@
       }
     ]
   },
+  "NP8_2ND_BVHB_V4.0.1.261111_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:11:46Z",
+        "asset": "NP8_2ND_BVHB_V4.0.1.261111_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/NP8_2ND_BVHB_V4.0.1.261111_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:33 GMT",
+        "sha256": "d061d2dcee5f178b799214ccad33df3c932e1106fa8b07e0f847ba1ff3ed98d6",
+        "size": 50470015,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP8_2ND_BVHB_V4.0.1.261111_R1.zip"
+      }
+    ]
+  },
   "RC2_16NR_BVHB_V3.1.1.260915_R1": {
     "revisions": [
       {
@@ -1088,6 +1114,19 @@
         "sha256": "7fe87148870f642133cf067c1edbf151636e87104641f55841ec2a5e47ac5664",
         "size": 12189472,
         "source_url": "https://www.herospeed.net/en/ver/IPC/RK/RC2_16NR_BVHB_V3.1.1.260915_R1.zip"
+      }
+    ]
+  },
+  "RC2_8NR_BVHB_V4.0.1.261120_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:11:50Z",
+        "asset": "RC2_8NR_BVHB_V4.0.1.261120_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/RC2_8NR_BVHB_V4.0.1.261120_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:15:09 GMT",
+        "sha256": "c3766e602c78b61bf3a52206f17c1bc3c2db63e823c53658c737428400a5b873",
+        "size": 5064185,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/RK/RC2_8NR_BVHB_V4.0.1.261120_R1.zip"
       }
     ]
   },
@@ -1114,6 +1153,19 @@
         "sha256": "df60a81b5029a60f810c9fb11661b15553bc9685a419edc660b56e8a1d599ac0",
         "size": 5064078,
         "source_url": "https://www.herospeed.net/en/ver/IPC/RK/RC4_8NR_BVHB_V4.0.0.261020_R2.zip"
+      }
+    ]
+  },
+  "RC4_8NR_BVHB_V4.0.1.261120_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:11:55Z",
+        "asset": "RC4_8NR_BVHB_V4.0.1.261120_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/RC4_8NR_BVHB_V4.0.1.261120_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:15:44 GMT",
+        "sha256": "7b0cec73f34fb2252d6336de4dc0aa8327c0b5bc4ab284f33a43cd2cb593ea84",
+        "size": 5065037,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/RK/RC4_8NR_BVHB_V4.0.1.261120_R1.zip"
       }
     ]
   },
@@ -1325,6 +1377,19 @@
       }
     ]
   },
+  "TL5_32NR_BVHB_V4.0.1.261017_R3": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:08Z",
+        "asset": "TL5_32NR_BVHB_V4.0.1.261017_R3.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TL5_32NR_BVHB_V4.0.1.261017_R3.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:37 GMT",
+        "sha256": "ab81540d1fafccb193843bc7842f16c2c5c36e3eae2ed36f034fd0c20af5b257",
+        "size": 16855294,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL5_32NR_BVHB_V4.0.1.261017_R3.zip"
+      }
+    ]
+  },
   "TL8_1ND_BVHB_V2.0.1.260415_R1": {
     "revisions": [
       {
@@ -1364,6 +1429,19 @@
       }
     ]
   },
+  "TL8_32NR_BVHB_V4.0.1.261111_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:15Z",
+        "asset": "TL8_32NR_BVHB_V4.0.1.261111_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TL8_32NR_BVHB_V4.0.1.261111_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:41 GMT",
+        "sha256": "bb740f0332fe6a6e372efee39b8eb067f73c51504bd70c1e08cb1c81c87e7a4f",
+        "size": 22730576,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL8_32NR_BVHB_V4.0.1.261111_R1.zip"
+      }
+    ]
+  },
   "TS8_32NR_BVHB_V3.1.0.260910_R5": {
     "revisions": [
       {
@@ -1390,6 +1468,32 @@
       }
     ]
   },
+  "TV12_32NR_BVHB_V4.0.1.261015_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:22Z",
+        "asset": "TV12_32NR_BVHB_V4.0.1.261015_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TV12_32NR_BVHB_V4.0.1.261015_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:48 GMT",
+        "sha256": "8738aba9462156df1bb6bc4f3e360329b9f18fe4589d5220bbc15dfe27a2de28",
+        "size": 22714407,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV12_32NR_BVHB_V4.0.1.261015_R1.zip"
+      }
+    ]
+  },
+  "TV2_32NR_BVHB_V4.0.1.261110_R1": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:27Z",
+        "asset": "TV2_32NR_BVHB_V4.0.1.261110_R1.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TV2_32NR_BVHB_V4.0.1.261110_R1.zip",
+        "last_modified": "Thu, 26 Nov 2026 03:37:45 GMT",
+        "sha256": "4493895fb4672e00b0e58ddabb91a5a4c1e3c06d3ba6f0153664bba7eab0dfd4",
+        "size": 16833531,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV2_32NR_BVHB_V4.0.1.261110_R1.zip"
+      }
+    ]
+  },
   "TV4_32NR_BVHB_V4.0.0.260827_R4": {
     "revisions": [
       {
@@ -1403,6 +1507,19 @@
       }
     ]
   },
+  "TV4_32NR_BVHB_V4.0.1.261020_R3": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:33Z",
+        "asset": "TV4_32NR_BVHB_V4.0.1.261020_R3.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TV4_32NR_BVHB_V4.0.1.261020_R3.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:44 GMT",
+        "sha256": "05b84949bc12cc3e027c22a5c6853d2302d6dc1f7e3d5369cac7e1db241e60c5",
+        "size": 18929562,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV4_32NR_BVHB_V4.0.1.261020_R3.zip"
+      }
+    ]
+  },
   "TV8_32NR_BVHB_V4.0.0.260907_R3": {
     "revisions": [
       {
@@ -1413,6 +1530,19 @@
         "sha256": "f51b39f97a22fa89560049d893caf76efdede9445248035641700103cd47aa4a",
         "size": 22994283,
         "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV8_32NR_BVHB_V4.0.0.260907_R3.zip"
+      }
+    ]
+  },
+  "TV8_32NR_BVHB_V4.0.1.261016_R2": {
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T17:12:38Z",
+        "asset": "TV8_32NR_BVHB_V4.0.1.261016_R2.zip",
+        "asset_url": "https://github.com/OpenIPC/herospeedupdates/releases/download/firmware-archive/TV8_32NR_BVHB_V4.0.1.261016_R2.zip",
+        "last_modified": "Thu, 26 Nov 2026 02:13:45 GMT",
+        "sha256": "e04e40cd71ca700d45f7f38a6859edb878d22a8aa985c823a02f0b74c9e1a82c",
+        "size": 22715622,
+        "source_url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV8_32NR_BVHB_V4.0.1.261016_R2.zip"
       }
     ]
   },
