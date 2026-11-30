@@ -26,6 +26,16 @@
       "series": "Eco",
       "resolution": "2MP",
       "solution": "RC2R/RC2RC",
+      "build": "RC2_8NR_BVHB_V4.0.1.261120_R1",
+      "time": "2026-11-26 10:29:21",
+      "url": "https://www.herospeed.net/en/ver/IPC/RK/RC2_8NR_BVHB_V4.0.1.261120_R1.zip",
+      "module": "RC2R"
+    },
+    {
+      "list": "current",
+      "series": "Eco",
+      "resolution": "2MP",
+      "solution": "RC2R/RC2RC",
       "build": "RC2_16NR_BVHB_V3.1.1.260915_R1",
       "time": "2026-10-17 16:09:07",
       "url": "https://www.herospeed.net/en/ver/IPC/RK/RC2_16NR_BVHB_V3.1.1.260915_R1.zip",
@@ -66,9 +76,9 @@
       "series": "Eco",
       "resolution": "4/5MP",
       "solution": "RC4R/RC4RC",
-      "build": "RC4_8NR_BVHB_V4.0.0.261020_R2",
-      "time": "2026-10-21 16:34:45",
-      "url": "https://www.herospeed.net/en/ver/IPC/RK/RC4_8NR_BVHB_V4.0.0.261020_R2.zip",
+      "build": "RC4_8NR_BVHB_V4.0.1.261120_R1",
+      "time": "2026-11-26 10:27:25",
+      "url": "https://www.herospeed.net/en/ver/IPC/RK/RC4_8NR_BVHB_V4.0.1.261120_R1.zip",
       "module": "RC4R"
     },
     {
@@ -144,11 +154,21 @@
     {
       "list": "current",
       "series": "Value",
+      "resolution": "2MP",
+      "solution": "TV2R/TV2RC",
+      "build": "TV2_32NR_BVHB_V4.0.1.261110_R1",
+      "time": "2026-11-26 10:59:57",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV2_32NR_BVHB_V4.0.1.261110_R1.zip",
+      "module": "TV2R"
+    },
+    {
+      "list": "current",
+      "series": "Value",
       "resolution": "4/5MP",
       "solution": "FCV5R/FCV5RC",
-      "build": "FCV5_16NR_BVHB_V2.0.0.260106_R2",
-      "time": "2026-01-20 11:03:26",
-      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FCV5_16NR_BVHB_V2.0.0.260106_R2.zip",
+      "build": "FCV5_16NR_BVHB_V3.1.0.261109_R1",
+      "time": "2026-11-26 10:29:54",
+      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FCV5_16NR_BVHB_V3.1.0.261109_R1.zip",
       "module": "FCV5R"
     },
     {
@@ -186,9 +206,9 @@
       "series": "Value",
       "resolution": "4/5MP",
       "solution": "KL5R/KL5RC",
-      "build": "KL5_32NR_BVHB_V4.0.0.260920_R2",
-      "time": "2026-10-17 16:11:31",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL5_32NR_BVHB_V4.0.0.260920_R2.zip",
+      "build": "KL5_32NR_BVHB_V4.0.1.261117_R1",
+      "time": "2026-11-26 10:31:27",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL5_32NR_BVHB_V4.0.1.261117_R1.zip",
       "module": "KL5R"
     },
     {
@@ -216,9 +236,9 @@
       "series": "Value",
       "resolution": "4/5MP",
       "solution": "TL5R/TL5RC",
-      "build": "TL5_32NR_BVHB_V4.0.0.260827_R6",
-      "time": "2026-10-17 16:12:44",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL5_32NR_BVHB_V4.0.0.260827_R6.zip",
+      "build": "TL5_32NR_BVHB_V4.0.1.261017_R3",
+      "time": "2026-11-26 10:36:09",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL5_32NR_BVHB_V4.0.1.261017_R3.zip",
       "module": "TL5R"
     },
     {
@@ -226,9 +246,9 @@
       "series": "Value",
       "resolution": "4/5MP",
       "solution": "TV4RC",
-      "build": "TV4_32NR_BVHB_V4.0.0.260827_R4",
-      "time": "2026-10-17 16:12:06",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV4_32NR_BVHB_V4.0.0.260827_R4.zip",
+      "build": "TV4_32NR_BVHB_V4.0.1.261020_R3",
+      "time": "2026-11-26 10:37:34",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV4_32NR_BVHB_V4.0.1.261020_R3.zip",
       "module": "TV4RC"
     },
     {
@@ -236,9 +256,9 @@
       "series": "Value",
       "resolution": "8MP",
       "solution": "FCV8R/FCV8RC",
-      "build": "FCV8_16NR_BVHB_V2.0.0.260730_R1",
-      "time": "2026-10-17 14:50:16",
-      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FCV8_16NR_BVHB_V2.0.0.260730_R1.zip",
+      "build": "FCV8_16NR_BVHB_V3.1.0.261114_R3",
+      "time": "2026-11-26 10:30:22",
+      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FCV8_16NR_BVHB_V3.1.0.261114_R3.zip",
       "module": "FCV8R"
     },
     {
@@ -256,9 +276,9 @@
       "series": "Value",
       "resolution": "8MP",
       "solution": "KL8R/KL8RC",
-      "build": "KL8_1ND_BVHB_V3.1.0.260910_R1",
-      "time": "2026-10-17 16:13:03",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_1ND_BVHB_V3.1.0.260910_R1.zip",
+      "build": "KL8_1ND_BVHB_V3.1.0.261109_R2",
+      "time": "2026-11-26 10:33:33",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_1ND_BVHB_V3.1.0.261109_R2.zip",
       "module": "KL8R"
     },
     {
@@ -266,9 +286,9 @@
       "series": "Value",
       "resolution": "8MP",
       "solution": "KL8R/KL8RC",
-      "build": "KL8_32NR_BVHB_V4.0.0.260918_R1",
-      "time": "2026-10-17 16:13:24",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_32NR_BVHB_V4.0.0.260918_R1.zip",
+      "build": "KL8_32NR_BVHB_V4.0.1.261111_R1",
+      "time": "2026-11-26 10:33:14",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_32NR_BVHB_V4.0.1.261111_R1.zip",
       "module": "KL8R"
     },
     {
@@ -286,9 +306,9 @@
       "series": "Value",
       "resolution": "8MP",
       "solution": "TL8R/TL8RC",
-      "build": "TL8_32NR_BVHB_V4.0.1.261013_R1",
-      "time": "2026-10-17 16:14:02",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL8_32NR_BVHB_V4.0.1.261013_R1.zip",
+      "build": "TL8_32NR_BVHB_V4.0.1.261111_R1",
+      "time": "2026-11-26 10:37:05",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TL8_32NR_BVHB_V4.0.1.261111_R1.zip",
       "module": "TL8R"
     },
     {
@@ -296,9 +316,9 @@
       "series": "Value",
       "resolution": "8MP",
       "solution": "TV8RC",
-      "build": "TV8_32NR_BVHB_V4.0.0.260907_R3",
-      "time": "2026-10-17 16:14:25",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV8_32NR_BVHB_V4.0.0.260907_R3.zip",
+      "build": "TV8_32NR_BVHB_V4.0.1.261016_R2",
+      "time": "2026-11-26 10:37:51",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV8_32NR_BVHB_V4.0.1.261016_R2.zip",
       "module": "TV8RC"
     },
     {
@@ -326,9 +346,9 @@
       "series": "Value",
       "resolution": "12MP",
       "solution": "TV12RC",
-      "build": "TV12_32NR_BVHB_V4.0.0.260907_R2",
-      "time": "2026-10-17 16:15:25",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV12_32NR_BVHB_V4.0.0.260907_R2.zip",
+      "build": "TV12_32NR_BVHB_V4.0.1.261015_R1",
+      "time": "2026-11-26 10:38:10",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/TV12_32NR_BVHB_V4.0.1.261015_R1.zip",
       "module": "TV12RC"
     },
     {
@@ -386,9 +406,9 @@
       "series": "Wi-Fi IPC",
       "resolution": "4/5MP",
       "solution": "FG400W",
-      "build": "FG4_16NR_BVHB_V3.1.0.260804_R4",
-      "time": "2026-10-17 14:51:26",
-      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FG4_16NR_BVHB_V3.1.0.260804_R4.zip",
+      "build": "FG4_16NR_BVHB_V3.1.4.261112_R1",
+      "time": "2026-11-26 10:30:50",
+      "url": "https://www.herospeed.net/en/ver/IPC/Fuhan/FG4_16NR_BVHB_V3.1.4.261112_R1.zip",
       "module": "FG400W"
     },
     {
@@ -416,9 +436,9 @@
       "series": "Active Deterrence",
       "resolution": "4/5MP",
       "solution": "KL5AD",
-      "build": "KL5_32NR_BVHB_V4.0.0.260920_R2",
-      "time": "2026-10-17 16:16:01",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL5_32NR_BVHB_V4.0.0.260920_R2.zip",
+      "build": "KL5_32NR_BVHB_V4.0.1.261117_R1",
+      "time": "2026-11-26 10:32:12",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL5_32NR_BVHB_V4.0.1.261117_R1.zip",
       "module": "KL5AD"
     },
     {
@@ -436,9 +456,9 @@
       "series": "Active Deterrence",
       "resolution": "8MP",
       "solution": "KL8AD",
-      "build": "KL8_1ND_BVHB_V3.1.0.260910_R1",
-      "time": "2026-10-17 16:17:58",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_1ND_BVHB_V3.1.0.260910_R1.zip",
+      "build": "KL8_1ND_BVHB_V3.1.0.261109_R2",
+      "time": "2026-11-26 10:32:33",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_1ND_BVHB_V3.1.0.261109_R2.zip",
       "module": "KL8AD"
     },
     {
@@ -446,9 +466,9 @@
       "series": "Active Deterrence",
       "resolution": "8MP",
       "solution": "KL8AD",
-      "build": "KL8_32NR_BVHB_V4.0.0.260918_R1",
-      "time": "2026-10-17 16:18:16",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_32NR_BVHB_V4.0.0.260918_R1.zip",
+      "build": "KL8_32NR_BVHB_V4.0.1.261111_R1",
+      "time": "2026-11-26 10:32:52",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KL8_32NR_BVHB_V4.0.1.261111_R1.zip",
       "module": "KL8AD"
     },
     {
@@ -526,9 +546,9 @@
       "series": "Panoramic Dual lens",
       "resolution": "8MP",
       "solution": "KS8DP",
-      "build": "KS8_1ND_BVHB_V4.0.1.261010_R2",
-      "time": "2026-10-17 16:19:39",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KS8_1ND_BVHB_V4.0.1.261010_R2.zip",
+      "build": "KS8_1ND_BVHB_V4.0.1.261111_R1",
+      "time": "2026-11-26 10:34:07",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KS8_1ND_BVHB_V4.0.1.261111_R1.zip",
       "module": "KS8DP"
     },
     {
@@ -546,9 +566,9 @@
       "series": "Panoramic Dual lens",
       "resolution": "16MP",
       "solution": "KS16DP",
-      "build": "KS16_1ND_BVHB_V4.0.0.260918_R3",
-      "time": "2026-10-17 16:19:52",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KS16_1ND_BVHB_V4.0.0.260918_R3.zip",
+      "build": "KS16_1ND_BVHB_V4.0.1.261112_R1",
+      "time": "2026-11-26 16:15:33",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/KS16_1ND_BVHB_V4.0.1.261112_R1.zip",
       "module": "KS16DP"
     },
     {
@@ -566,9 +586,9 @@
       "series": "AI-ISP",
       "resolution": "4/5MP",
       "solution": "NP4AC",
-      "build": "NP4_2ND_BVHB_V4.0.0.260911_R2",
-      "time": "2026-10-17 16:20:29",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP4_2ND_BVHB_V4.0.0.260911_R2.zip",
+      "build": "NP4_2ND_BVHB_V4.0.1.261112_R1",
+      "time": "2026-11-26 10:35:06",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP4_2ND_BVHB_V4.0.1.261112_R1.zip",
       "module": "NP4AC"
     },
     {
@@ -576,9 +596,9 @@
       "series": "AI-ISP",
       "resolution": "8MP",
       "solution": "NP8AC",
-      "build": "NP8_2ND_BVHB_V4.0.0.260918_R2",
-      "time": "2026-10-17 16:20:43",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP8_2ND_BVHB_V4.0.0.260918_R2.zip",
+      "build": "NP8_2ND_BVHB_V4.0.1.261111_R1",
+      "time": "2026-11-26 10:35:22",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP8_2ND_BVHB_V4.0.1.261111_R1.zip",
       "module": "NP8AC"
     },
     {
@@ -586,9 +606,9 @@
       "series": "AI-ISP",
       "resolution": "12MP",
       "solution": "NP12AC",
-      "build": "NP12_2ND_BVHB_V4.0.0.260920_R2",
-      "time": "2026-10-17 16:20:57",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP12_2ND_BVHB_V4.0.0.260920_R2.zip",
+      "build": "NP12_2ND_BVHB_V4.0.1.261112_R1",
+      "time": "2026-11-26 10:35:43",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NP12_2ND_BVHB_V4.0.1.261112_R1.zip",
       "module": "NP12AC"
     },
     {
@@ -596,9 +616,9 @@
       "series": "License Plate Recognition",
       "resolution": "4MP",
       "solution": "NL4RC",
-      "build": "NL4_2ND_BVHB_V4.0.0.261009_R3",
-      "time": "2026-10-17 16:21:15",
-      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NL4_2ND_BVHB_V4.0.0.261009_R3.zip",
+      "build": "NL4_2ND_BVHB_V4.0.1.261110_R1",
+      "time": "2026-11-26 10:34:34",
+      "url": "https://www.herospeed.net/en/ver/IPC/NOVATEK_IPC/NL4_2ND_BVHB_V4.0.1.261110_R1.zip",
       "module": "NL4RC"
     },
     {
